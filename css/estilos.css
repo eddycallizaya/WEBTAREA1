@@ -1,0 +1,18 @@
+body{
+    color: blue;
+    background-color: black;
+}
+h1{
+    color: brown;
+}
+h2{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+img{
+    width: 50px;;
+    height: 100px;
+}
+.perras{
+    color: brown;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
